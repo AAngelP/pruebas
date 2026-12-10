@@ -7,8 +7,8 @@
 | Carrera | Ingeniería en Sistemas Computacionales |
 | Academia / Unidad de aprendizaje | Sistemas Distribuidos |
 | Equipo | 11 |
-| Alumno | Ángel Pérez Alejandro |
-| Boleta | 2021630793 |
+| Alumnos | Ángel Pérez Alejandro, Santos Garduño Hugo, 
+Peña Reyes Óscar Yishaq |
 | Grupo | 7CV1 |
 | Plan de estudios | 2020 |
 | Fecha | 01/12/2026 |
